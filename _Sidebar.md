@@ -1,1 +1,1 @@
-Select among the list what you want to learn about.
+Command-Line (CLI)
