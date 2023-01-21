@@ -1,6 +1,36 @@
 This page will guide you through the use of the command-line a.k.a. CLI for `ergpy`.
 
 
+```mermaid
+---
+title: Ergpy CLI features
+---
+flowchart TD
+    subgraph implemented
+    wallet-address
+    box-info
+    version
+    end
+
+    ergpy([ergpy]):::root
+    ergpy --> get:::command
+    ergpy --> create:::command
+    ergpy --> send:::command
+    ergpy --> version:::command
+
+    get --> wallet-address
+    get --> box-info
+
+    send --> simple
+    send --> token
+
+    create --> nft
+    create --> token
+    create --> gensis-box
+    create --> issuer-box
+```
+
+
 
 # Getting started
 
