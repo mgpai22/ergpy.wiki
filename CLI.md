@@ -10,6 +10,8 @@ flowchart TD
     wallet-address
     box-info
     version
+    simple
+    token
     end
 
     ergpy([ergpy]):::root
