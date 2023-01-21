@@ -1,4 +1,4 @@
 Welcome to the `ergpy` wiki.
 
-# Sections
+## Sections
 - [CLI](https://github.com/mgpai22/ergpy/wiki/CLI)
