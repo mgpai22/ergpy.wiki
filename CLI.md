@@ -95,7 +95,17 @@ Options:
 
 # Examples
 
-TODO
+## Show package `version`
+
+```sh
+$ ergpy version
+ergpy 0.1.10.0 
+```
+
+> **Note**
+> 
+> The output should be blue if your terminal supports it!
+
 
 # Contacts
 
